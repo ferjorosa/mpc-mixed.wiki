@@ -9,6 +9,7 @@ Once Python 3 is installed, the following packages should be added:
 * <a href="https://numpy.org/">Numpy</a>
 * <a href="https://www.scipy.org/">Scipy</a>
 * <a href="https://orange3.readthedocs.io/projects/orange-data-mining-library/en/latest/index.html">Orange3</a>
+* <a href="https://github.com/SPFlow/SPFlow">SPFlow</a>
 
 For simplicity, you can install the <a href="https://www.anaconda.com/">Anaconda toolkit</a>.
 
