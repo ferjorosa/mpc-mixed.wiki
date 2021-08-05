@@ -25,4 +25,4 @@ In order to run the methods that are implemented in R, we encourage to use RStud
 ## Comparative cluster analysis
 GLSL generates a completed dataset that allows us to analyze the partitions using Python. We can analyze the socio-demographic aspects of each cluster with the "python-project/analyze_results/Parkinson analysis.ipynb" notebook: 
 
-![alt text](https://i.imgur.com/ZORcf2J.png "Run Parkinson analysis notebook")
+![alt text](https://i.imgur.com/dBz2g5V.png "Run Parkinson analysis notebook")
