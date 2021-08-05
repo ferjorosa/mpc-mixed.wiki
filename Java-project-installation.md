@@ -11,4 +11,4 @@ Once the Git project has been downloaded/cloned, then the process is identical t
 
 Once the installation has finished you should see something like this:
 
-![alt text](https://i.imgur.com/TNgPWQJ.png "Imported project on Intellij IDEA")
+![alt text](https://i.imgur.com/RQiQ4Lv.png "Imported project on Intellij IDEA")
