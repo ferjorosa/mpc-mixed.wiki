@@ -21,3 +21,8 @@ In order to run the methods that are implemented in Java, we encourage to use In
 In order to run the methods that are implemented in R, we encourage to use RStudio. We provide two scripts, one for ClustMD and another for MixCluster:
 
 ![alt text](https://i.imgur.com/qyY9uoV.png "Run Parkinson R script")
+
+## Comparative cluster analysis
+GLSL generates a completed dataset that allows us to analyze the partitions using Python. We can analyze the socio-demographic aspects of each cluster with the "python-project/analyze_results/Parkinson analysis.ipynb" notebook: 
+
+![alt text](https://i.imgur.com/ZORcf2J.png "Run Parkinson analysis notebook")
