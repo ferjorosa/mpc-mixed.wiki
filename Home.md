@@ -4,3 +4,5 @@ In order to work with this project, you need to first download/clone the project
 
 * <a href="https://github.com/ferjorosa/mpc-mixed/wiki/Java-project-installation">Java project installation</a>.
 * <a href="https://github.com/ferjorosa/mpc-mixed/wiki/Python-project-installation">Python project installation</a>.
+* <a href="https://github.com/ferjorosa/mpc-mixed/wiki/R-project-installation">R project installation</a>.
+
